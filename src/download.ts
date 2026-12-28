@@ -71,15 +71,12 @@ export async function decodePage(connection: Connection, address: PublicKey, pag
 
 export type LibraryFile = { signature: string; time: number | null; manifest: Manifest }
 
-/** Left out of this site's lists, by manifest signature. The files stay on the chain and their links still open. */
-const UNLISTED = new Set(['4HysdCGq5ZA4oAPW3EB1eUbJNjTz2ELufpWVXBqvytMPzqBHpkVVDxp33ktVNw3u6YTno66HXxanGpJrEwFudwyX'])
-
 export async function listLibrary(connection: Connection): Promise<LibraryFile[]> {
   const sigs = await retry(() => connection.getSignaturesForAddress(LIBRARY, { limit: 1000 }))
   const decoded = await decodePage(connection, LIBRARY, sigs)
   return sigs.flatMap((s, i) => {
     const d = decoded[i]
-    return d?.kind === 'manifest' && !UNLISTED.has(s.signature) ? [{ signature: s.signature, time: s.blockTime ?? null, manifest: d.manifest }] : []
+    return d?.kind === 'manifest' ? [{ signature: s.signature, time: s.blockTime ?? null, manifest: d.manifest }] : []
   })
 }
 
