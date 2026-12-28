@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 500" fill="#ff6a45">
+  <!-- Row 1 -->
+  <rect x="100" y="0" width="40" height="40" rx="4"/>
+  <rect x="150" y="0" width="40" height="40" rx="4"/>
+  <!-- Row 2 -->
+  <rect x="50" y="50" width="40" height="40" rx="4"/>
+  <rect x="100" y="50" width="40" height="40" rx="4"/>
+  <rect x="150" y="50" width="40" height="40" rx="4"/>
+  <!-- Row 3 -->
+  <rect x="0" y="100" width="40" height="40" rx="4"/>
+  <rect x="50" y="100" width="40" height="40" rx="4"/>
+  <rect x="100" y="100" width="40" height="40" rx="4"/>
+  <rect x="150" y="100" width="40" height="40" rx="4"/>
+  <rect x="200" y="100" width="40" height="40" rx="4"/>
+  <!-- Row 4 -->
+  <rect x="0" y="150" width="40" height="40" rx="4"/>
+  <rect x="50" y="150" width="40" height="40" rx="4"/>
+  <rect x="100" y="150" width="40" height="40" rx="4"/>
+  <rect x="150" y="150" width="40" height="40" rx="4"/>
+  <rect x="200" y="150" width="40" height="40" rx="4"/>
+  <rect x="250" y="150" width="40" height="40" rx="4"/>
+  <!-- Row 5 -->
+  <rect x="0" y="200" width="40" height="40" rx="4"/>
+  <rect x="50" y="200" width="40" height="40" rx="4"/>
+  <rect x="100" y="200" width="40" height="40" rx="4"/>
+  <rect x="150" y="200" width="40" height="40" rx="4"/>
+  <rect x="200" y="200" width="40" height="40" rx="4"/>
+  <rect x="250" y="200" width="40" height="40" rx="4"/>
+  <!-- Row 6 - narrowing -->
+  <rect x="50" y="250" width="40" height="40" rx="4"/>
+  <rect x="100" y="250" width="40" height="40" rx="4"/>
+  <rect x="150" y="250" width="40" height="40" rx="4"/>
+  <rect x="200" y="250" width="40" height="40" rx="4"/>
+  <!-- Row 7 -->
+  <rect x="100" y="300" width="40" height="40" rx="4"/>
+  <rect x="150" y="300" width="40" height="40" rx="4"/>
+  <!-- Row 8 - single drop -->
+  <rect x="100" y="350" width="40" height="40" rx="4"/>
+  <rect x="150" y="350" width="40" height="40" rx="4"/>
+  <!-- Row 9 - drip -->
+  <rect x="120" y="410" width="40" height="40" rx="4"/>
+</svg>
