@@ -30,7 +30,7 @@ export const secondsFor = (chunks: number) => chunks / CHUNKS_PER_SECOND + 4
 
 export async function prepare(file: File): Promise<Prepared> {
   if (file.size === 0) throw new Error('That file is empty.')
-  if (file.size > MAX_FILE_BYTES) throw new Error('Files are limited to 100 MB.')
+  if (file.size > MAX_FILE_BYTES) throw new Error('Files are limited to 1 GB.')
   const raw = new Uint8Array(await file.arrayBuffer())
   const mime = cleanMime(file.type)
   let stored: Uint8Array = raw

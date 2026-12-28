@@ -34,7 +34,7 @@ export const CHUNK_BYTES = 3276
 /** What a manifest means when it does not say. */
 const DEFAULT_CHUNK_BYTES = { 2: 2898, 3: 3354 }
 export const LAMPORTS_PER_TX = 5000
-export const MAX_FILE_BYTES = 100 * 1024 * 1024
+export const MAX_FILE_BYTES = 1024 ** 3
 /** A full memo and a tip use about 3,000. Asking for little gets a transaction picked sooner. */
 const COMPUTE_UNITS = 10_000
 const LOADED_BYTES = 512 * 1024

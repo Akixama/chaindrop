@@ -96,7 +96,7 @@ function Home({ library }: { library: Library }) {
           <div><dt>SOL to store 1 MB</dt><dd>{(lamportsFor(1e6) / 1e9).toFixed(4)}</dd></div>
           {files.length > 0
             ? <div><dt>{files.length === 1 ? 'file' : 'files'} in the library</dt><dd>{count(files.length)}</dd></div>
-            : <div><dt>largest file you can drop</dt><dd>100 MB</dd></div>}
+            : <div><dt>largest file you can drop</dt><dd>1 GB</dd></div>}
         </dl>
       </section>
       <section><LikeFive /></section>
